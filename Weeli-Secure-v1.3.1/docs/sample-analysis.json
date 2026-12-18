@@ -1,0 +1,61 @@
+{
+  "password": {
+    "score": 15,
+    "length": 11,
+    "categories": [
+      true,
+      false,
+      true,
+      false
+    ],
+    "suggestions": [
+      "A longer password or a unique phrase can make it harder to guess.",
+      "Avoid common passwords, repeated characters and predictable sequences.",
+      "Use a unique password for every account and enable MFA."
+    ],
+    "label": "Weak"
+  },
+  "phishing": {
+    "host": "example.invalid",
+    "protocol": "HTTP",
+    "protocolNote": "HTTP requests are not encrypted. Avoid entering sensitive information. This does not change the phishing-risk score.",
+    "score": 47,
+    "findings": [
+      {
+        "name": "Embedded credentials",
+        "weight": 35,
+        "detail": "Text before @ can disguise the actual destination."
+      },
+      {
+        "name": "Account-related wording",
+        "weight": 12,
+        "detail": "Verify identity through a known official website before entering credentials."
+      }
+    ],
+    "label": "Elevated concern"
+  },
+  "clean": {
+    "host": "example.com",
+    "protocol": "HTTPS",
+    "protocolNote": "HTTPS describes how the link requests a connection; it does not prove the website is trustworthy.",
+    "score": 0,
+    "findings": [],
+    "label": "No URL warning signs found"
+  },
+  "facebookHttp": {
+    "host": "facebook.com",
+    "protocol": "HTTP",
+    "protocolNote": "HTTP requests are not encrypted. Avoid entering sensitive information. This does not change the phishing-risk score.",
+    "score": 0,
+    "findings": [],
+    "label": "No URL warning signs found"
+  },
+  "facebookHttps": {
+    "host": "facebook.com",
+    "protocol": "HTTPS",
+    "protocolNote": "HTTPS describes how the link requests a connection; it does not prove the website is trustworthy.",
+    "score": 0,
+    "findings": [],
+    "label": "No URL warning signs found"
+  }
+}

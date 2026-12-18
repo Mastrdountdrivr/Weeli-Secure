@@ -1,0 +1,3 @@
+147 JavaScript assertions passed.
+12 new reputation scoring assertions passed (159 total).
+2 resolver fallback assertions passed (161 total).

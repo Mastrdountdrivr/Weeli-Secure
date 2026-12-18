@@ -1,0 +1,53 @@
+{
+  "target": "https://example.com/",
+  "status": 200,
+  "score": 14,
+  "findings": [
+    {
+      "name": "HTTPS transport",
+      "state": "pass",
+      "detail": "HTTPS response received. The hosting runtime handles TLS verification; certificate details are not exposed."
+    },
+    {
+      "name": "HSTS",
+      "state": "review",
+      "detail": "Consider enforcing HTTPS-only transport."
+    },
+    {
+      "name": "Content security policy",
+      "state": "review",
+      "detail": "Consider an appropriate policy restricting content sources."
+    },
+    {
+      "name": "MIME sniffing protection",
+      "state": "review",
+      "detail": "Consider X-Content-Type-Options: nosniff."
+    },
+    {
+      "name": "Referrer policy",
+      "state": "review",
+      "detail": "Consider limiting referrer information."
+    },
+    {
+      "name": "Browser permissions",
+      "state": "review",
+      "detail": "Consider restricting unused browser features."
+    },
+    {
+      "name": "Framing controls",
+      "state": "review",
+      "detail": "Consider frame-ancestors or X-Frame-Options."
+    },
+    {
+      "name": "Cookie attributes",
+      "state": "info",
+      "detail": "No individually exposed Set-Cookie headers on this HEAD response; cookie security was not assessed."
+    },
+    {
+      "name": "HTTP response",
+      "state": "info",
+      "detail": "HEAD status 200. Only one response was examined; redirects were not followed."
+    }
+  ],
+  "tls": null
+}

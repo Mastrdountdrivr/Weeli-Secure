@@ -1,0 +1,47 @@
+test_conflict_does_not_start_proxy (test_remote_access.LauncherTests.test_conflict_does_not_start_proxy) ... ok
+test_launches_private_foreground_serve (test_remote_access.LauncherTests.test_launches_private_foreground_serve) ... ok
+test_local_pc_still_works (test_remote_access.ProxyTests.test_local_pc_still_works) ... ok
+test_private_dashboard (test_remote_access.ProxyTests.test_private_dashboard) ... ok
+test_proxy_rewritten_host (test_remote_access.ProxyTests.test_proxy_rewritten_host) ... ok
+test_proxy_scan_same_origin (test_remote_access.ProxyTests.test_proxy_scan_same_origin) ... ok
+test_reject_bare_remote_host (test_remote_access.ProxyTests.test_reject_bare_remote_host) ... ok
+test_reject_funnel (test_remote_access.ProxyTests.test_reject_funnel) ... ok
+test_reject_insecure_forwarded_protocol (test_remote_access.ProxyTests.test_reject_insecure_forwarded_protocol) ... ok
+test_reject_missing_account (test_remote_access.ProxyTests.test_reject_missing_account) ... ok
+test_reject_missing_origin (test_remote_access.ProxyTests.test_reject_missing_origin) ... ok
+test_reject_private_scan_target (test_remote_access.ProxyTests.test_reject_private_scan_target) ... ok
+test_reject_wrong_account (test_remote_access.ProxyTests.test_reject_wrong_account) ... ok
+test_reject_wrong_forwarded_host (test_remote_access.ProxyTests.test_reject_wrong_forwarded_host) ... ok
+test_reject_wrong_origin (test_remote_access.ProxyTests.test_reject_wrong_origin) ... ok
+test_port_conflict (test_remote_access.StatusTests.test_port_conflict) ... ok
+test_status_invalid_host (test_remote_access.StatusTests.test_status_invalid_host) ... ok
+test_status_missing_identity (test_remote_access.StatusTests.test_status_missing_identity) ... ok
+test_status_not_running (test_remote_access.StatusTests.test_status_not_running) ... ok
+test_status_running (test_remote_access.StatusTests.test_status_running) ... ok
+test_blocked (test_reputation.ReputationTests.test_blocked) ... ok
+test_both_schemes (test_reputation.ReputationTests.test_both_schemes) ... ok
+test_full_lookup_unconfigured (test_reputation.ReputationTests.test_full_lookup_unconfigured) ... ok
+test_full_no_match (test_reputation.ReputationTests.test_full_no_match) ... ok
+test_invalid (test_reputation.ReputationTests.test_invalid) ... ok
+test_nonexistent (test_reputation.ReputationTests.test_nonexistent) ... ok
+test_other_host_rejected (test_reputation.ReputationTests.test_other_host_rejected) ... ok
+test_outage (test_reputation.ReputationTests.test_outage) ... ok
+test_reserved_invalid (test_reputation.ReputationTests.test_reserved_invalid) ... ok
+test_resolved (test_reputation.ReputationTests.test_resolved) ... ok
+test_frontend (test_scanner.ApiTests.test_frontend) ... ok
+test_invalid_payload (test_scanner.ApiTests.test_invalid_payload) ... ok
+test_origin (test_scanner.ApiTests.test_origin) ... ok
+test_private_rejected (test_scanner.ApiTests.test_private_rejected) ... ok
+test_successful_json (test_scanner.ApiTests.test_successful_json) ... ok
+test_assessment (test_scanner.ScannerTests.test_assessment) ... ok
+test_blocks_private_addresses (test_scanner.ScannerTests.test_blocks_private_addresses) ... ok
+test_connection_failure (test_scanner.ScannerTests.test_connection_failure) ... ok
+test_mixed_dns_rejected (test_scanner.ScannerTests.test_mixed_dns_rejected) ... ok
+test_parse (test_scanner.ScannerTests.test_parse) ... ok
+test_real_http_response_on_fixture (test_scanner.ScannerTests.test_real_http_response_on_fixture) ... ok
+test_real_tls_response_on_fixture (test_scanner.ScannerTests.test_real_tls_response_on_fixture) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 2.598s
+
+OK
